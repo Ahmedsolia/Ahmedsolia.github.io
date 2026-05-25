@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ahmed Abdelkader — Data Scientist & AI Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ░░ NOISE OVERLAY ░░ -->
+  <div class="noise"></div>
+
+  <!-- ░░ NAV ░░ -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">AA<span class="logo-dot">.</span></a>
+      <ul class="nav-links">
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="mailto:ahmedabdelkadersolia@gmail.com" class="nav-cta">Hire Me</a></li>
+      </ul>
+      <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav-mobile" id="navMobile">
+      <a href="#projects" class="mob-link">Projects</a>
+      <a href="#experience" class="mob-link">Experience</a>
+      <a href="#skills" class="mob-link">Skills</a>
+      <a href="mailto:ahmedabdelkadersolia@gmail.com" class="mob-link">Hire Me</a>
+    </div>
+  </nav>
+
+  <!-- ░░ HERO ░░ -->
+  <section id="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-glow glow-1"></div>
+    <div class="hero-glow glow-2"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal-fade">Egypt-Japan University of Science & Technology</p>
+      <h1 class="hero-name reveal-up">Ahmed<br /><span class="name-accent">Abdelkader</span></h1>
+      <p class="hero-tagline"><span id="typed-text"></span><span class="cursor">|</span></p>
+      <p class="hero-summary reveal-fade">
+        Building end-to-end ML pipelines across computer vision, NLP,
+        speech recognition, and predictive modeling — with a relentless
+        focus on quantified outcomes and clean engineering.
+      </p>
+      <div class="hero-links reveal-fade">
+        <a href="https://github.com/Ahmedsolia/" target="_blank" rel="noopener" class="btn-primary">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+          GitHub
+        </a>
+        <a href="mailto:ahmedabdelkadersolia@gmail.com" class="btn-secondary">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          Contact
+        </a>
+        <a href="https://www.linkedin.com/in/ahmedsolia/" target="_blank" rel="noopener" class="btn-ghost">LinkedIn →</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ░░ PROJECTS ░░ -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">// 01</span>
+        <h2 class="section-title">Projects</h2>
+        <p class="section-sub">Six end-to-end ML builds — from raw data to deployed outputs.</p>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- Card 1 -->
+        <article class="project-card reveal-card" data-index="0">
+          <div class="card-top">
+            <span class="card-num">01</span>
+            <div class="card-tags">
+              <span class="tag tag-nlp">NLP</span>
+              <span class="tag tag-dl">Deep Learning</span>
+              <span class="tag tag-deploy">Deployed</span>
+            </div>
+          </div>
+          <h3 class="card-title">Arabic Speech Recognition<br/><em>Fine-tuned Whisper</em></h3>
+          <p class="card-objective">Fine-tuned OpenAI Whisper-small on the Arabic Speech Corpus to produce a high-accuracy dialectal Arabic ASR system with a real-time transcription interface.</p>
+          <ul class="card-approach">
+            <li>Full weight unfreezing + Seq2SeqTrainer with gradient checkpointing, CosLR, and early stopping optimized on WER & CER.</li>
+            <li>End-to-end Arabic normalization pipeline: Buckwalter conversion, diacritics removal, alif/ya normalization, SpecAugment augmentation.</li>
+            <li>Deployed via interactive Streamlit frontend supporting microphone and file upload.</li>
+          </ul>
+          <div class="card-metrics">
+            <div class="metric"><span class="metric-val">10.1%</span><span class="metric-label">WER</span></div>
+            <div class="metric"><span class="metric-val">3.2%</span><span class="metric-label">CER</span></div>
+          </div>
+          <div class="card-stack">
+            <span>PyTorch</span><span>HuggingFace</span><span>Whisper</span><span>Streamlit</span><span>SpecAugment</span>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="project-card reveal-card" data-index="1">
+          <div class="card-top">
+            <span class="card-num">02</span>
+            <div class="card-tags">
+              <span class="tag tag-cv">Computer Vision</span>
+              <span class="tag tag-med">Medical AI</span>
+            </div>
+          </div>
+          <h3 class="card-title">Brain Tumor MRI Classification<br/><em>Hybrid CV Pipeline</em></h3>
+          <p class="card-objective">4-class MRI tumor classifier (Glioma, Meningioma, Pituitary, No Tumor) using a hybrid deep-feature fusion strategy with handcrafted texture descriptors.</p>
+          <ul class="card-approach">
+            <li>Benchmarked VGG16 & ResNet50 as frozen extractors; fused ResNet50 + GLCM + PCA before training a final SVM classifier.</li>
+            <li>Full preprocessing: Median Filter → Contrast Stretching → CLAHE (8×8) → Butterworth Low-Pass Filter.</li>
+            <li>Ablation confirmed ResNet50 + GLCM + PCA outperformed all single-source baselines.</li>
+          </ul>
+          <div class="card-metrics">
+            <div class="metric"><span class="metric-val">87.06%</span><span class="metric-label">Accuracy</span></div>
+            <div class="metric"><span class="metric-val">0.8275</span><span class="metric-label">Kappa</span></div>
+          </div>
+          <div class="card-stack">
+            <span>PyTorch</span><span>Scikit-learn</span><span>ResNet50</span><span>SVM</span><span>GLCM</span><span>PCA</span><span>OpenCV</span>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="project-card reveal-card" data-index="2">
+          <div class="card-top">
+            <span class="card-num">03</span>
+            <div class="card-tags">
+              <span class="tag tag-pred">Predictive Modeling</span>
+              <span class="tag tag-env">Energy</span>
+            </div>
+          </div>
+          <h3 class="card-title">Solar PV Power Forecasting<br/><em>Aswan, Egypt</em></h3>
+          <p class="card-objective">Data-driven pipeline forecasting solar photovoltaic output from meteorological sensor data in Aswan, framed around climate-change-driven concept drift.</p>
+          <ul class="card-approach">
+            <li>Parallel regression + classification pipelines (Decision Tree, KNN, Naive Bayes) on 398 records.</li>
+            <li>Applied PCA (79.75% variance), SVD (94.58% variance), and LDA (~79.7% discriminatory variance).</li>
+            <li>Validated feature significance with ANOVA F-tests and Chi-Square analysis (p &lt; 0.05).</li>
+          </ul>
+          <div class="card-metrics">
+            <div class="metric"><span class="metric-val">R²=0.79</span><span class="metric-label">Regression</span></div>
+            <div class="metric"><span class="metric-val">61%</span><span class="metric-label">Classification</span></div>
+          </div>
+          <div class="card-stack">
+            <span>Scikit-learn</span><span>PCA</span><span>SVD</span><span>LDA</span><span>SciPy</span><span>Seaborn</span>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="project-card reveal-card" data-index="3">
+          <div class="card-top">
+            <span class="card-num">04</span>
+            <div class="card-tags">
+              <span class="tag tag-ml">Machine Learning</span>
+              <span class="tag tag-med">Healthcare</span>
+            </div>
+          </div>
+          <h3 class="card-title">Diabetes Prediction Model<br/><em>Clinical ML Pipeline</em></h3>
+          <p class="card-objective">End-to-end diabetes prediction pipeline on ~100,000 clinical samples using systematic feature selection, ensemble methods, and GridSearchCV tuning.</p>
+          <ul class="card-approach">
+            <li>EDA & feature selection on 15 clinical indicators to surface the highest-impact predictors.</li>
+            <li>GridSearchCV over <code>max_depth</code>, <code>n_estimators</code>, <code>learning_rate</code> with cross-validated ensemble training.</li>
+            <li>Logistic Regression baseline → tuned ensemble model with full performance reporting.</li>
+          </ul>
+          <div class="card-metrics">
+            <div class="metric"><span class="metric-val">85%</span><span class="metric-label">Accuracy</span></div>
+            <div class="metric"><span class="metric-val">0.84</span><span class="metric-label">F1-Score</span></div>
+          </div>
+          <div class="card-stack">
+            <span>Scikit-learn</span><span>GridSearchCV</span><span>Pandas</span><span>Seaborn</span><span>Ensemble</span>
+          </div>
+        </article>
+
+        <!-- Card 5 -->
+        <article class="project-card reveal-card" data-index="4">
+          <div class="card-top">
+            <span class="card-num">05</span>
+            <div class="card-tags">
+              <span class="tag tag-da">Data Analysis</span>
+              <span class="tag tag-biz">Business Intel</span>
+            </div>
+          </div>
+          <h3 class="card-title">Financial Sales Analysis<br/><em>Data-Driven EDA</em></h3>
+          <p class="card-objective">Comprehensive EDA on 5,000+ global financial sales records to surface pricing, discount-sensitivity, and regional performance insights from raw transactional data.</p>
+          <ul class="card-approach">
+            <li>Data cleaning, type normalization, and feature engineering to derive profitability and discount-sensitivity metrics.</li>
+            <li>Multi-dimensional Matplotlib, Seaborn, and Plotly visualizations mapping revenue seasonality and regional distribution.</li>
+            <li>Segmented analysis across time, region, and discount tier to isolate key profitability drivers.</li>
+          </ul>
+          <div class="card-metrics">
+            <div class="metric"><span class="metric-val">~15%</span><span class="metric-label">Profit Increase (low discount)</span></div>
+            <div class="metric"><span class="metric-val">Oct–Dec</span><span class="metric-label">Peak Season</span></div>
+          </div>
+          <div class="card-stack">
+            <span>Pandas</span><span>Matplotlib</span><span>Seaborn</span><span>Plotly</span><span>EDA</span>
+          </div>
+        </article>
+
+        <!-- Card 6 -->
+        <article class="project-card reveal-card card-inprogress" data-index="5">
+          <div class="card-top">
+            <span class="card-num">06</span>
+            <div class="card-tags">
+              <span class="tag tag-dl">Deep Learning</span>
+              <span class="tag tag-sig">Signal Processing</span>
+              <span class="tag tag-wip">In Progress</span>
+            </div>
+          </div>
+          <h3 class="card-title">Epileptic Seizure Prediction<br/><em>Multi-Model EEG Pipeline</em></h3>
+          <p class="card-objective">Robust seizure prediction pipeline on the CHB-MIT EEG dataset — systematically comparing 6 neural architectures via downstream SVM feature quality benchmarking.</p>
+          <ul class="card-approach">
+            <li>Dual-modality datasets (EEG-only + EEG+ECG) structured across 5 frequency bands: Delta, Theta, Alpha, Beta, Gamma.</li>
+            <li>6 architectures including CNN + LSTM + Conformer hybrid for local frequency, temporal, and global context capture.</li>
+            <li>SVM validation stage fed by penultimate dense-layer embeddings to isolate and compare learned feature quality.</li>
+          </ul>
+          <div class="card-metrics">
+            <div class="metric wip-metric"><span class="metric-val">🔬</span><span class="metric-label">Benchmarks Pending</span></div>
+          </div>
+          <div class="card-stack">
+            <span>PyTorch</span><span>CNN+LSTM</span><span>Conformer</span><span>SVM</span><span>CHB-MIT</span><span>EEG/ECG</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ EXPERIENCE ░░ -->
+  <section id="experience" class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">// 02</span>
+        <h2 class="section-title">Experience & Education</h2>
+      </div>
+
+      <div class="timeline">
+
+        <div class="timeline-item reveal-left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-body">
+            <div class="timeline-meta">
+              <span class="tl-date">Jun 2025 – Dec 2025</span>
+              <span class="tl-type">Internship</span>
+            </div>
+            <h3 class="tl-role">AI & Data Science Intern</h3>
+            <p class="tl-org">Digital Egypt Pioneers Initiative (DEPI) — Remote</p>
+            <ul class="tl-bullets">
+              <li>Designed and automated data cleaning, preprocessing, and validation pipelines in Python and SQL for downstream ML workflows.</li>
+              <li>Performed comprehensive EDA applying statistical analysis and feature engineering to surface actionable insights.</li>
+              <li>Built Power BI and Python dashboards communicating key KPIs and analytical findings to stakeholders.</li>
+            </ul>
+            <div class="tl-stack">
+              <span>Python</span><span>SQL</span><span>Power BI</span><span>Pandas</span><span>EDA</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal-left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-body">
+            <div class="timeline-meta">
+              <span class="tl-date">2025</span>
+              <span class="tl-type">Internship</span>
+            </div>
+            <h3 class="tl-role">Machine Learning Intern</h3>
+            <p class="tl-org">GTC</p>
+            <ul class="tl-bullets">
+              <li>Implemented and evaluated supervised and unsupervised ML models using Scikit-learn across classification and regression tasks.</li>
+              <li>Reinforced practical understanding of algorithm selection, training pipeline design, and performance evaluation.</li>
+            </ul>
+            <div class="tl-stack">
+              <span>Scikit-learn</span><span>Python</span><span>Supervised Learning</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal-left">
+          <div class="timeline-dot dot-edu"></div>
+          <div class="timeline-body">
+            <div class="timeline-meta">
+              <span class="tl-date">Sept 2023 – Present</span>
+              <span class="tl-type">Education</span>
+            </div>
+            <h3 class="tl-role">B.Sc. Computer Science</h3>
+            <p class="tl-org">Egypt-Japan University of Science & Technology (E-JUST) — GPA: 3.34 / 4.0</p>
+            <ul class="tl-bullets">
+              <li>Relevant Coursework: Intelligent Systems · Mathematics of Data Science · Probability & Statistics · Data Structures & Algorithms · Signal Processing · Software Engineering</li>
+            </ul>
+            <div class="tl-stack">
+              <span>IEEE-EMBS Member</span><span>Robotics Club</span><span>HackerRank Instructor</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ SKILLS ░░ -->
+  <section id="skills" class="section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-label">// 03</span>
+        <h2 class="section-title">Technical Skills</h2>
+        <p class="section-sub">The toolkit behind the results.</p>
+      </div>
+
+      <div class="skills-grid">
+
+        <div class="skill-group reveal-card">
+          <h4 class="skill-group-title"><span class="sg-icon">⌨</span> Languages</h4>
+          <div class="pills">
+            <span class="pill pill-core">Python</span>
+            <span class="pill pill-core">C++</span>
+            <span class="pill pill-core">SQL</span>
+          </div>
+        </div>
+
+        <div class="skill-group reveal-card">
+          <h4 class="skill-group-title"><span class="sg-icon">🧠</span> ML / DL Frameworks</h4>
+          <div class="pills">
+            <span class="pill pill-ml">Scikit-learn</span>
+            <span class="pill pill-ml">PyTorch</span>
+            <span class="pill pill-ml">TensorFlow</span>
+            <span class="pill pill-ml">Keras</span>
+          </div>
+        </div>
+
+        <div class="skill-group reveal-card">
+          <h4 class="skill-group-title"><span class="sg-icon">🔬</span> Deep Learning</h4>
+          <div class="pills">
+            <span class="pill pill-dl">CNNs</span>
+            <span class="pill pill-dl">RNNs / LSTMs</span>
+            <span class="pill pill-dl">Transformers</span>
+            <span class="pill pill-dl">VGG16</span>
+            <span class="pill pill-dl">ResNet50</span>
+            <span class="pill pill-dl">Whisper</span>
+            <span class="pill pill-dl">Transfer Learning</span>
+          </div>
+        </div>
+
+        <div class="skill-group reveal-card">
+          <h4 class="skill-group-title"><span class="sg-icon">🎙</span> NLP & Speech</h4>
+          <div class="pills">
+            <span class="pill pill-nlp">ASR</span>
+            <span class="pill pill-nlp">Fine-tuning</span>
+            <span class="pill pill-nlp">Text Normalization</span>
+            <span class="pill pill-nlp">WER / CER</span>
+            <span class="pill pill-nlp">Seq2Seq</span>
+          </div>
+        </div>
+
+        <div class="skill-group reveal-card">
+          <h4 class="skill-group-title"><span class="sg-icon">👁</span> Computer Vision</h4>
+          <div class="pills">
+            <span class="pill pill-cv">Image Classification</span>
+            <span class="pill pill-cv">Segmentation</span>
+            <span class="pill pill-cv">CLAHE</span>
+            <span class="pill pill-cv">Medical Imaging</span>
+            <span class="pill pill-cv">Feature Fusion</span>
+          </div>
+        </div>
+
+        <div class="skill-group reveal-card">
+          <h4 class="skill-group-title"><span class="sg-icon">📊</span> Data Science & Viz</h4>
+          <div class="pills">
+            <span class="pill pill-data">Pandas</span>
+            <span class="pill pill-data">NumPy</span>
+            <span class="pill pill-data">SciPy</span>
+            <span class="pill pill-data">PCA / SVD / LDA</span>
+            <span class="pill pill-data">Matplotlib</span>
+            <span class="pill pill-data">Seaborn</span>
+            <span class="pill pill-data">Plotly</span>
+            <span class="pill pill-data">Power BI</span>
+          </div>
+        </div>
+
+        <div class="skill-group reveal-card">
+          <h4 class="skill-group-title"><span class="sg-icon">🛠</span> Tools & Platforms</h4>
+          <div class="pills">
+            <span class="pill pill-tools">Git</span>
+            <span class="pill pill-tools">Google Colab</span>
+            <span class="pill pill-tools">Streamlit</span>
+            <span class="pill pill-tools">HuggingFace Hub</span>
+            <span class="pill pill-tools">Kaggle</span>
+            <span class="pill pill-tools">Linux</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ FOOTER ░░ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <p class="footer-name">Ahmed Abdelkader Solia</p>
+        <div class="footer-links">
+          <a href="https://github.com/Ahmedsolia/" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/ahmedsolia/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="mailto:ahmedabdelkadersolia@gmail.com">Email</a>
+        </div>
+        <p class="footer-note">Built with HTML · CSS · Vanilla JS</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // ── TYPING ANIMATION ──────────────────────────────────────────
+    const phrases = [
+      "Data Scientist & AI Developer",
+      "ML Pipeline Engineer",
+      "Computer Vision Specialist",
+      "NLP & Speech Recognition"
+    ];
+    let phraseIndex = 0, charIndex = 0, isDeleting = false;
+    const typedEl = document.getElementById("typed-text");
+
+    function type() {
+      const current = phrases[phraseIndex];
+      if (isDeleting) {
+        typedEl.textContent = current.substring(0, charIndex--);
+        if (charIndex < 0) { isDeleting = false; phraseIndex = (phraseIndex + 1) % phrases.length; setTimeout(type, 500); return; }
+        setTimeout(type, 40);
+      } else {
+        typedEl.textContent = current.substring(0, charIndex++);
+        if (charIndex > current.length) { isDeleting = true; setTimeout(type, 1800); return; }
+        setTimeout(type, 65);
+      }
+    }
+    setTimeout(type, 1200);
+
+    // ── STICKY NAV ────────────────────────────────────────────────
+    const navbar = document.getElementById("navbar");
+    window.addEventListener("scroll", () => {
+      navbar.classList.toggle("scrolled", window.scrollY > 60);
+    });
+
+    // ── HAMBURGER ─────────────────────────────────────────────────
+    const hamburger = document.getElementById("hamburger");
+    const navMobile = document.getElementById("navMobile");
+    hamburger.addEventListener("click", () => {
+      hamburger.classList.toggle("open");
+      navMobile.classList.toggle("open");
+    });
+    navMobile.querySelectorAll(".mob-link").forEach(l => l.addEventListener("click", () => {
+      hamburger.classList.remove("open");
+      navMobile.classList.remove("open");
+    }));
+
+    // ── SCROLL REVEAL ─────────────────────────────────────────────
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: "0px 0px -60px 0px" });
+
+    document.querySelectorAll(".reveal-up, .reveal-fade, .reveal-left, .reveal-card").forEach(el => {
+      revealObserver.observe(el);
+    });
+
+    // ── STAGGER CARDS ─────────────────────────────────────────────
+    document.querySelectorAll(".reveal-card").forEach((card, i) => {
+      card.style.transitionDelay = `${(i % 3) * 0.1}s`;
+    });
+
+    // ── HERO INITIAL REVEALS ──────────────────────────────────────
+    window.addEventListener("load", () => {
+      setTimeout(() => document.querySelector(".hero-eyebrow")?.classList.add("visible"), 300);
+      setTimeout(() => document.querySelector(".hero-name")?.classList.add("visible"), 500);
+      setTimeout(() => document.querySelector(".hero-summary")?.classList.add("visible"), 900);
+      setTimeout(() => document.querySelector(".hero-links")?.classList.add("visible"), 1100);
+    });
+
+    // ── SMOOTH SCROLL ─────────────────────────────────────────────
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    });
+  </script>
+</body>
+</html>
